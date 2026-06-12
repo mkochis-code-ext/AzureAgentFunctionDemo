@@ -1,0 +1,10 @@
+project_name         = "agentdemo"
+environment          = "dev"
+location             = "eastus"
+apim_publisher_email = "you@example.com"
+
+# Add any Azure Functions Agent runtime feature flags here.
+function_agent_app_settings = {
+  # Example:
+  # AzureFunctionsAgentEnabled = "true"
+}
